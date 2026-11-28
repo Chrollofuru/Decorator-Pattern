@@ -52,9 +52,4 @@ classDiagram
     Cimb --> BankAccount
 ```
 
-## How to Run
 
-```
-javac -d out src/cimb/*.java
-java -cp out cimb.Cimb
-```
