@@ -14,6 +14,7 @@ Develop a decorator pattern approach that will implement the given UML diagram.
 
 ## UML Class Diagram
 
+![UML Class Diagram](uml-diagram.png)
 
 ```
 
